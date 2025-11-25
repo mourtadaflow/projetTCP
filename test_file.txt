@@ -1,0 +1,13 @@
+Ceci est un fichier de test pour l'application de transfert TCP.
+
+Ce fichier peut être utilisé pour tester les fonctionnalités:
+- GET: téléchargement depuis le serveur
+- WRITE: téléversement vers le serveur
+- LIST: liste des fichiers disponibles
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+
+=== FIN DU FICHIER DE TEST ===
+
